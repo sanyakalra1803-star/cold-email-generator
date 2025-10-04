@@ -6,8 +6,9 @@ from portfolio import Portfolio
 from utils import clean_text
 
 def create_streamlit_app(llm,portfolio,clean_text):
+        
     st.title('Cold Mail Generator')
-    url_input=st.text_input("Enter a URL:",value='https://careers.nike.com/software-engineer-iii-itc/job/R-68281')
+    url_input=st.text_input("Enter a URL:",value='https://www.amazon.jobs/en/jobs/2873204/software-dev-engineer-test')
     submit_button=st.button("Submit")
 
     if submit_button:
